@@ -19,3 +19,5 @@ Thumbs.db
 *.wbproj
 
 maplayout/node_modules/
+config.bat
+node_modules
